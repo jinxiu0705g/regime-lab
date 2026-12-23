@@ -1,0 +1,27 @@
+<svg viewBox="0 0 1024 414" xmlns="http://www.w3.org/2000/svg" role="img">
+<title>UNRATE vintage audit. Shaded bands show changed allocations.</title>
+<rect width="1024" height="414" fill="#f5f7f4" rx="18"/>
+<g font-family="system-ui,sans-serif" fill="#243d3a">
+<text x="52" y="48" font-size="23" font-weight="bold">When did a revision change the weight?</text>
+<text x="52" y="78" font-size="15">EUR exposure  /  35 monthly intervals  /  shaded columns mark disagreements</text>
+<text x="92.00" y="304" font-size="14" text-anchor="middle">2022-01</text>
+<rect x="240.11" y="110" width="24.69" height="165" fill="#f5dda6"/>
+<text x="240.11" y="304" font-size="14" text-anchor="middle">2022-07</text>
+<rect x="289.49" y="110" width="24.69" height="165" fill="#f5dda6"/>
+<text x="388.23" y="304" font-size="14" text-anchor="middle">2023-01</text>
+<rect x="486.97" y="110" width="24.69" height="165" fill="#f5dda6"/>
+<rect x="511.66" y="110" width="24.69" height="165" fill="#f5dda6"/>
+<text x="536.34" y="304" font-size="14" text-anchor="middle">2023-07</text>
+<rect x="659.77" y="110" width="24.69" height="165" fill="#f5dda6"/>
+<rect x="684.46" y="110" width="24.69" height="165" fill="#f5dda6"/>
+<text x="684.46" y="304" font-size="14" text-anchor="middle">2024-01</text>
+<text x="832.57" y="304" font-size="14" text-anchor="middle">2024-07</text>
+<text x="931.31" y="304" font-size="14" text-anchor="middle">2024-11</text>
+<path d="M92 126H956" stroke="#c5d5cf"/><text x="39" y="131">75%</text>
+<path d="M92 191H956" stroke="#c5d5cf"/><text x="39" y="196">50%</text>
+<path d="M92 256H956" stroke="#c5d5cf"/><text x="39" y="261">25%</text>
+<path d="M92 126.0H116.69V126.0H141.37V126.0H166.06V126.0H190.74V126.0H215.43V126.0H240.11V191.0H264.80V126.0H289.49V256.0H314.17V126.0H338.86V256.0H363.54V191.0H388.23V191.0H412.91V126.0H437.60V191.0H462.29V191.0H486.97V191.0H511.66V256.0H536.34V256.0H561.03V256.0H585.71V256.0H610.40V256.0H635.09V256.0H659.77V126.0H684.46V126.0H709.14V126.0H733.83V256.0H758.51V256.0H783.20V256.0H807.89V256.0H832.57V256.0H857.26V256.0H881.94V256.0H906.63V191.0H931.31V126.0H956.00" fill="none" stroke="#11685f" stroke-width="4"/>
+<path d="M92 345h42" stroke="#11685f" stroke-width="4"/><text x="146" y="350">As published</text>
+<path d="M92 126.0H116.69V126.0H141.37V126.0H166.06V126.0H190.74V126.0H215.43V126.0H240.11V126.0H264.80V126.0H289.49V191.0H314.17V126.0H338.86V256.0H363.54V191.0H388.23V191.0H412.91V126.0H437.60V191.0H462.29V191.0H486.97V126.0H511.66V191.0H536.34V256.0H561.03V256.0H585.71V256.0H610.40V256.0H635.09V256.0H659.77V191.0H684.46V191.0H709.14V126.0H733.83V256.0H758.51V256.0H783.20V256.0H807.89V256.0H832.57V256.0H857.26V256.0H881.94V256.0H906.63V191.0H931.31V126.0H956.00" fill="none" stroke="#b84e25" stroke-width="4" stroke-dasharray="8 5"/>
+<path d="M348 345h42" stroke="#b84e25" stroke-width="4" stroke-dasharray="8 5"/><text x="402" y="350">Revised in Dec 2025</text>
+<text x="92" y="388" font-size="13">Source: BLS, via ALFRED  /  UNRATE, three-month change  /  same observation months</text></g></svg>
